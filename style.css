@@ -1,0 +1,28 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #fff6f8 0%, #f7f0ff 100%);
+  color: #333;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+.game-container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: #ffffffcc;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+button {
+  background-color: #ffd6e0;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+button:hover {
+  background-color: #ffc0cb;
+}
